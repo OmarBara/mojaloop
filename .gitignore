@@ -6,4 +6,5 @@
 
 
 # VSCode directory
-.vscode
+config.bat
+node_modules
